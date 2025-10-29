@@ -1,0 +1,6 @@
+Análisis de Requisitos
+Diseño
+Implementación
+Pruebas
+Despliegue 
+Mantenimiento
